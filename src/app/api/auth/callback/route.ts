@@ -14,7 +14,7 @@ export async function GET(req: NextRequest) {
     response.cookies.set("access_token",session.accessToken, {
         httpOnly: true,
         maxAge: 24*60*60*1000, // 1 day in seconds
-        secure: false, // Set to true if using HTTPS
+        secure: true, // Set to true if using HTTPS
         path: "/", // Set the path for the cookie
     })
     
